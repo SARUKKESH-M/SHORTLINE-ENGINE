@@ -1,3 +1,5 @@
-AI disclosure
-Tools used: [PERPLEXITY, CLAUDE & CHATGPT]
-Used for: research, drafting this proposal, scaffolding and test fixtures. Architecture, engine logic and UI are designed, reviewed and understood by us, and every shipped line is ours to explain. All code, styling and seed data are original, with no scraped assets or copied source.
+# AI disclosure
+
+Tools used: Perplexity, Claude, ChatGPT, Gemini, Scispace, Arena AI, Genspark, DeepSeek, Meta AI, Oxalpha and Google Antigravity.
+
+Used for: research, drafting the proposal, the prototype engine code, tests, fixtures and documentation. The team reviews and understands every submitted line. No scraped or copied code or assets.

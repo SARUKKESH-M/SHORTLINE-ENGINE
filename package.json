@@ -1,0 +1,8 @@
+{
+  "name": "shortline-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Clean-room, dependency-free link engine for Shortline (Clone Hackathon educational build)",
+  "scripts": { "test": "node --test" }
+}
